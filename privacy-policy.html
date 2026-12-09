@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Bubur Racing</title>
+  <style>
+    :root {
+      --ink: #121426;
+      --navy: #213052;
+      --slate: #2f3858;
+      --yellow: #ffd133;
+      --cream: #fff2d0;
+      --red: #c2293d;
+      --blue: #2961db;
+      --text: #eef1fa;
+      --muted: #b8c2df;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: linear-gradient(180deg, #121426 0%, #1b2440 100%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 28px 18px 56px; }
+    header {
+      background: var(--navy);
+      border: 3px solid var(--ink);
+      box-shadow: 0 6px 0 var(--ink);
+      padding: 22px 24px;
+      margin-bottom: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand { margin: 0; color: var(--yellow); font-size: 1.55rem; letter-spacing: 0.5px; }
+    .sub { margin: 4px 0 0; color: var(--cream); font-size: 0.92rem; }
+    .lang-switch { display: flex; gap: 8px; }
+    .lang-btn {
+      border: 2px solid var(--ink);
+      background: var(--slate);
+      color: var(--cream);
+      padding: 7px 14px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+    .lang-btn.active { background: var(--red); color: #fff; }
+    nav { margin-bottom: 18px; display: flex; gap: 14px; flex-wrap: wrap; font-size: 0.92rem; }
+    nav a { color: var(--yellow); text-decoration: none; font-weight: 600; }
+    nav a:hover { text-decoration: underline; }
+    section {
+      background: rgba(33, 48, 82, 0.85);
+      border: 2px solid var(--ink);
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    h2 { margin: 0 0 10px; color: var(--yellow); font-size: 1.15rem; }
+    p { margin: 0 0 10px; color: var(--text); }
+    p:last-child, ul:last-child { margin-bottom: 0; }
+    ul { margin: 6px 0 10px; padding-left: 20px; color: var(--text); }
+    li { margin-bottom: 6px; }
+    a { color: #7db0ff; }
+    .meta { color: var(--muted); font-size: 0.9rem; }
+    footer { text-align: center; color: var(--muted); font-size: 0.85rem; margin-top: 28px; }
+    [data-lang="id"] { display: none; }
+    body.id [data-lang="en"] { display: none; }
+    body.id [data-lang="id"] { display: block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1 class="brand">BUBUR RACING</h1>
+        <p class="sub" data-lang="en">Privacy Policy &bull; Effective December 9, 2026</p>
+        <p class="sub" data-lang="id">Kebijakan Privasi &bull; Berlaku mulai 9 Desember 2026</p>
+      </div>
+      <div class="lang-switch" aria-label="Language switch">
+        <button class="lang-btn active" id="btn-en" type="button" onclick="setLang('en')">English</button>
+        <button class="lang-btn" id="btn-id" type="button" onclick="setLang('id')">Indonesia</button>
+      </div>
+    </header>
+
+    <nav>
+      <a href="./privacy-policy.html" data-lang="en">Privacy Policy</a>
+      <a href="./privacy-policy.html" data-lang="id">Kebijakan Privasi</a>
+      <a href="./support.html" data-lang="en">Support &amp; FAQ</a>
+      <a href="./support.html" data-lang="id">Bantuan &amp; FAQ</a>
+    </nav>
+
+    <!-- ENGLISH -->
+    <main data-lang="en">
+      <section>
+        <h2>1. Overview</h2>
+        <p>This Privacy Policy describes how <strong>Bubur Racing</strong> (<em>Bubur Racing Simulator</em>) handles information when you play our iOS game.</p>
+        <p>We value your privacy. The game works completely offline without requiring any account, login, or personal profile.</p>
+      </section>
+
+      <section>
+        <h2>2. Data Stored Locally on Your Device</h2>
+        <p>Bubur Racing does not operate a remote game server or cloud save service. All gameplay progress and preferences are stored locally on your device using iOS <code>UserDefaults</code>, including:</p>
+        <ul>
+          <li>Earned coins, unlocked and selected motorbikes</li>
+          <li>High score, best arrival time, best serving combo, and completed runs</li>
+          <li>Language preference, tutorial status, and audio/control/graphics settings</li>
+        </ul>
+        <p>This data never leaves your device and is permanently removed if you uninstall the app.</p>
+      </section>
+
+      <section>
+        <h2>3. Advertising &amp; App Tracking Transparency (ATT)</h2>
+        <p>Bubur Racing is free to play and uses <strong>Google Mobile Ads (AdMob)</strong> to display:</p>
+        <ul>
+          <li>Adaptive banner ads on menu screens (Garage, Results, Settings)</li>
+          <li>Optional rewarded ads on the Results screen to double sales coins</li>
+          <li>Interstitial ads between runs (starting from the second completed run, at most once every 3 minutes)</li>
+        </ul>
+        <p>Maximum ad content rating is configured to <strong>Parental Guidance (PG)</strong>.</p>
+        <p>Before initializing the AdMob SDK, the app displays Apple's <strong>App Tracking Transparency (ATT)</strong> prompt. If you choose <strong>Allow</strong>, AdMob may use your device's Advertising Identifier (IDFA), IP address, and ad-interaction diagnostics to deliver relevant ads and prevent fraud. If you choose <strong>Ask App Not to Track</strong>, IDFA is not accessed and only non-personalized / contextual ads are requested.</p>
+        <p>You can change your tracking preference at any time in <strong>iOS Settings &rarr; Privacy &amp; Security &rarr; Tracking</strong>.</p>
+        <p>For details on how Google handles advertising data, please review <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google Advertising Technologies</a>.</p>
+      </section>
+
+      <section>
+        <h2>4. What We Do Not Collect</h2>
+        <ul>
+          <li>No account registration, name, email address, phone number, or contact list access</li>
+          <li>No precise GPS location, camera, microphone, or photo library access</li>
+          <li>No in-app purchases (IAP) or payment information</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>5. Children's Privacy</h2>
+        <p>Bubur Racing does not knowingly collect personal data from children under 13 (or the applicable age of digital consent in your jurisdiction). Ad content is capped at Parental Guidance (PG).</p>
+      </section>
+
+      <section>
+        <h2>6. Changes &amp; Contact</h2>
+        <p>We may update this Privacy Policy from time to time. Updates will be posted on this page with an updated effective date.</p>
+        <p>If you have any questions about this Privacy Policy, please contact us at <a href="mailto:toya.luckyrich@gmail.com">toya.luckyrich@gmail.com</a>.</p>
+      </section>
+    </main>
+
+    <!-- INDONESIAN -->
+    <main data-lang="id">
+      <section>
+        <h2>1. Ringkasan</h2>
+        <p>Kebijakan Privasi ini menjelaskan bagaimana <strong>Bubur Racing</strong> (<em>Bubur Racing Simulator</em>) mengelola informasi saat Anda memainkan game iOS kami.</p>
+        <p>Kami menghargai privasi Anda. Game dapat dimainkan secara offline tanpa perlu membuat akun, login, atau profil pribadi.</p>
+      </section>
+
+      <section>
+        <h2>2. Data yang Disimpan Lokal di Perangkat</h2>
+        <p>Bubur Racing tidak menggunakan server jarak jauh atau sinkronisasi cloud. Seluruh progres permainan dan pengaturan disimpan secara lokal di perangkat Anda melalui <code>UserDefaults</code> iOS, meliputi:</p>
+        <ul>
+          <li>Jumlah koin, motor yang terbuka dan dipilih</li>
+          <li>Skor tertinggi, waktu tiba tercepat, combo terbaik, dan jumlah run selesai</li>
+          <li>Pilihan bahasa, status tutorial, serta pengaturan audio, kontrol, dan grafis</li>
+        </ul>
+        <p>Data tersebut tidak dikirim ke server kami dan akan terhapus permanen jika Anda menghapus aplikasi.</p>
+      </section>
+
+      <section>
+        <h2>3. Iklan &amp; App Tracking Transparency (ATT)</h2>
+        <p>Bubur Racing gratis dimainkan dan menggunakan <strong>Google Mobile Ads (AdMob)</strong> untuk menampilkan:</p>
+        <ul>
+          <li>Iklan banner adaptif di layar menu (Garasi, Hasil, Pengaturan)</li>
+          <li>Iklan rewarded opsional di layar Hasil untuk menggandakan koin jualan</li>
+          <li>Iklan interstitial antar sesi (mulai dari run selesai kedua, maksimal 1 kali setiap 3 menit)</li>
+        </ul>
+        <p>Rating konten iklan maksimum diatur ke <strong>Parental Guidance (PG)</strong>.</p>
+        <p>Sebelum menginisialisasi AdMob SDK, aplikasi menampilkan dialog <strong>App Tracking Transparency (ATT)</strong> milik Apple. Jika Anda memilih <strong>Izinkan (Allow)</strong>, AdMob dapat menggunakan pengenal iklan perangkat (IDFA), alamat IP, dan sinyal interaksi iklan untuk menayangkan iklan yang relevan serta mencegah penipuan. Jika Anda memilih <strong>Minta App untuk Tidak Melacak</strong>, IDFA tidak diakses dan hanya iklan non-personalisasi yang diminta.</p>
+        <p>Anda dapat mengubah izin pelacakan kapan saja melalui <strong>Pengaturan iOS &rarr; Privasi &amp; Keamanan &rarr; Pelacakan</strong>.</p>
+        <p>Informasi selengkapnya mengenai pengelolaan data oleh Google tersedia di <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Kebijakan Privasi Google</a> dan <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Teknologi Periklanan Google</a>.</p>
+      </section>
+
+      <section>
+        <h2>4. Data yang Tidak Kami Kumpulkan</h2>
+        <ul>
+          <li>Tidak ada pendaftaran akun, nama, email, nomor telepon, atau akses daftar kontak</li>
+          <li>Tidak ada akses lokasi GPS, kamera, mikrofon, atau galeri foto</li>
+          <li>Tidak ada pembelian dalam aplikasi (IAP) atau data pembayaran</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>5. Privasi Anak</h2>
+        <p>Bubur Racing tidak secara sengaja mengumpulkan data pribadi dari anak di bawah usia yang dipersyaratkan hukum yang berlaku (termasuk UU PDP No. 27/2022 di Indonesia). Rating iklan dibatasi maksimal PG.</p>
+      </section>
+
+      <section>
+        <h2>6. Perubahan &amp; Kontak</h2>
+        <p>Kebijakan Privasi ini dapat diperbarui sewaktu-waktu dan akan diumumkan di halaman ini dengan tanggal berlaku terbaru.</p>
+        <p>Pertanyaan mengenai kebijakan privasi dapat dikirim ke <a href="mailto:toya.luckyrich@gmail.com">toya.luckyrich@gmail.com</a>.</p>
+      </section>
+    </main>
+
+    <footer>
+      &copy; 2026 Bubur Racing. All rights reserved.
+    </footer>
+  </div>
+
+  <script>
+    function setLang(l) {
+      document.body.classList.toggle('id', l === 'id');
+      document.documentElement.lang = l;
+      document.getElementById('btn-en').classList.toggle('active', l === 'en');
+      document.getElementById('btn-id').classList.toggle('active', l === 'id');
+    }
+  </script>
+</body>
+</html>

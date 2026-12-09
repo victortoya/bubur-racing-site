@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support — Bubur Racing</title>
+  <style>
+    :root {
+      --ink: #121426;
+      --navy: #213052;
+      --slate: #2f3858;
+      --yellow: #ffd133;
+      --cream: #fff2d0;
+      --red: #c2293d;
+      --blue: #2961db;
+      --text: #eef1fa;
+      --muted: #b8c2df;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: linear-gradient(180deg, #121426 0%, #1b2440 100%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 28px 18px 56px; }
+    header {
+      background: var(--navy);
+      border: 3px solid var(--ink);
+      box-shadow: 0 6px 0 var(--ink);
+      padding: 22px 24px;
+      margin-bottom: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand { margin: 0; color: var(--yellow); font-size: 1.55rem; letter-spacing: 0.5px; }
+    .sub { margin: 4px 0 0; color: var(--cream); font-size: 0.92rem; }
+    .lang-switch { display: flex; gap: 8px; }
+    .lang-btn {
+      border: 2px solid var(--ink);
+      background: var(--slate);
+      color: var(--cream);
+      padding: 7px 14px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+    .lang-btn.active { background: var(--red); color: #fff; }
+    nav { margin-bottom: 18px; display: flex; gap: 14px; flex-wrap: wrap; font-size: 0.92rem; }
+    nav a { color: var(--yellow); text-decoration: none; font-weight: 600; }
+    nav a:hover { text-decoration: underline; }
+    section {
+      background: rgba(33, 48, 82, 0.85);
+      border: 2px solid var(--ink);
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    h2 { margin: 0 0 10px; color: var(--yellow); font-size: 1.15rem; }
+    h3 { margin: 14px 0 6px; color: var(--cream); font-size: 1rem; }
+    p { margin: 0 0 10px; color: var(--text); }
+    p:last-child, ul:last-child { margin-bottom: 0; }
+    ul { margin: 6px 0 10px; padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: #7db0ff; }
+    .cta {
+      display: inline-block;
+      margin-top: 6px;
+      padding: 10px 18px;
+      background: var(--blue);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+      border: 2px solid var(--ink);
+    }
+    .cta:hover { filter: brightness(1.1); }
+    footer { text-align: center; color: var(--muted); font-size: 0.85rem; margin-top: 28px; }
+    [data-lang="id"] { display: none; }
+    body.id [data-lang="en"] { display: none; }
+    body.id [data-lang="id"] { display: block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1 class="brand">BUBUR RACING</h1>
+        <p class="sub" data-lang="en">Player Support &amp; FAQ &bull; iOS 17.0+ (Version 1.0.0)</p>
+        <p class="sub" data-lang="id">Bantuan Pemain &amp; FAQ &bull; iOS 17.0+ (Versi 1.0.0)</p>
+      </div>
+      <div class="lang-switch" aria-label="Language switch">
+        <button class="lang-btn active" id="btn-en" type="button" onclick="setLang('en')">English</button>
+        <button class="lang-btn" id="btn-id" type="button" onclick="setLang('id')">Indonesia</button>
+      </div>
+    </header>
+
+    <nav>
+      <a href="./privacy-policy.html" data-lang="en">Privacy Policy</a>
+      <a href="./privacy-policy.html" data-lang="id">Kebijakan Privasi</a>
+      <a href="./support.html" data-lang="en">Support &amp; FAQ</a>
+      <a href="./support.html" data-lang="id">Bantuan &amp; FAQ</a>
+    </nav>
+
+    <!-- ENGLISH -->
+    <main data-lang="en">
+      <section>
+        <h2>Contact Support</h2>
+        <p>Need help with <strong>Bubur Racing</strong>, found a bug, or have feedback? Reach out to our support team by email and we will get back to you as soon as possible.</p>
+        <p><a class="cta" href="mailto:toya.luckyrich@gmail.com?subject=Bubur%20Racing%20iOS%20Support">Email Support: toya.luckyrich@gmail.com</a></p>
+        <p style="margin-top: 12px;">To help us investigate issues quickly, please include:</p>
+        <ul>
+          <li>Your iPhone/iPad model and iOS version</li>
+          <li>App version (<code>1.0.0</code>)</li>
+          <li>A short description or screenshot of what happened</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Quick Controls Guide</h2>
+        <h3>Phase 1 — Dawn Street Race (05:00 &rarr; 07:00)</h3>
+        <ul>
+          <li><strong>Steer:</strong> Drag the bottom-left analog pad (<code>◀ ● ▶</code>).</li>
+          <li><strong>Gas &amp; Brake:</strong> Auto Gas is enabled by default; hold <strong>BRAKE</strong> before sharp turns. You can turn Auto Gas off in Settings for manual throttle.</li>
+          <li><strong>Boost:</strong> Fill the meter via near-misses, slipstreaming behind large vehicles, or clean landings, then tap <strong>BOOST</strong>.</li>
+        </ul>
+        <h3>Phase 2 — Porridge Stall</h3>
+        <ul>
+          <li><strong>Build Order:</strong> Always tap the <strong>Porridge</strong> pot (left) first, then add Broth and toppings matching the customer's icons (<code>✕</code> = skip, <code>×2</code> = double).</li>
+          <li><strong>Serve / Trash:</strong> Swipe <strong>UP</strong> on the center styrofoam bowl to serve, or swipe <strong>DOWN</strong> to dump mistakes into the trash bin.</li>
+          <li><strong>Replay Order:</strong> Tap the customer's speech bubble to replay the order.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Frequently Asked Questions (FAQ)</h2>
+        <h3>How do I switch between English and Indonesian?</h3>
+        <p>Open <strong>Settings</strong> (gear icon on the Title, Garage, or Pause screen) and choose <strong>English</strong> or <strong>Indonesia</strong> under Language.</p>
+
+        <h3>How do I replay the in-game tutorial?</h3>
+        <p>Open <strong>Settings</strong> and tap <strong>Replay Tutorial</strong>. The interactive tutorials for both racing and serving will appear on your next run.</p>
+
+        <h3>How do I save battery or improve frame rate on older devices?</h3>
+        <p>Enable <strong>Battery Saver Mode (graphics)</strong> in <strong>Settings</strong>.</p>
+
+        <h3>Why does my background music keep playing / why is game sound muted?</h3>
+        <p>Bubur Racing respects your device's silent switch and uses ambient audio so your own music apps can continue playing. Check your silent switch and the Music / Sound effects sliders in Settings.</p>
+
+        <h3>How do I manage App Tracking or ad preferences?</h3>
+        <p>You can update tracking permissions anytime under <strong>iOS Settings &rarr; Privacy &amp; Security &rarr; Tracking</strong>. Rewarded ads are completely optional.</p>
+      </section>
+    </main>
+
+    <!-- INDONESIAN -->
+    <main data-lang="id">
+      <section>
+        <h2>Hubungi Dukungan</h2>
+        <p>Mengalami kendala saat bermain <strong>Bubur Racing</strong>, menemukan bug, atau ingin memberi masukan? Kirim email ke tim dukungan kami dan kami akan segera merespons.</p>
+        <p><a class="cta" href="mailto:toya.luckyrich@gmail.com?subject=Bubur%20Racing%20iOS%20Support">Kirim Email: toya.luckyrich@gmail.com</a></p>
+        <p style="margin-top: 12px;">Agar kami bisa membantu lebih cepat, mohon sertakan:</p>
+        <ul>
+          <li>Model iPhone/iPad dan versi iOS Anda</li>
+          <li>Versi aplikasi (<code>1.0.0</code>)</li>
+          <li>Penjelasan singkat atau tangkapan layar masalah yang dialami</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Panduan Kontrol Singkat</h2>
+        <h3>Fase 1 — Balapan Subuh (05:00 &rarr; 07:00)</h3>
+        <ul>
+          <li><strong>Setir:</strong> Geser pad analog di kiri bawah (<code>◀ ● ▶</code>).</li>
+          <li><strong>Gas &amp; Rem:</strong> Gas Otomatis aktif secara default; tahan <strong>REM</strong> sebelum tikungan tajam. Gas Otomatis dapat dimatikan di Pengaturan.</li>
+          <li><strong>Gaspol:</strong> Isi meter dengan menyalip tipis, slipstream di belakang truk/bus, atau mendarat mulus, lalu tekan <strong>GASPOL</strong>.</li>
+        </ul>
+        <h3>Fase 2 — Lapak Bubur</h3>
+        <ul>
+          <li><strong>Racik Pesanan:</strong> Selalu tap dandang <strong>Bubur</strong> (kiri) lebih dulu, lalu tambahkan Kuah dan topping sesuai ikon pesanan (<code>✕</code> = tanpa, <code>×2</code> = ekstra).</li>
+          <li><strong>Serahkan / Buang:</strong> Swipe <strong>KE ATAS</strong> pada styrofoam tengah untuk menyerahkan, atau swipe <strong>KE BAWAH</strong> untuk membuang isi ke ember.</li>
+          <li><strong>Ulang Pesanan:</strong> Ketuk balon pesanan pelanggan untuk melihat ulang pesanan.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Pertanyaan Umum (FAQ)</h2>
+        <h3>Bagaimana cara mengganti bahasa Inggris / Indonesia?</h3>
+        <p>Buka <strong>Pengaturan</strong> (ikon roda gigi di Title, Garasi, atau Pause) lalu pilih <strong>Indonesia</strong> atau <strong>English</strong> pada opsi Bahasa.</p>
+
+        <h3>Bagaimana cara mengulang tutorial game?</h3>
+        <p>Buka <strong>Pengaturan</strong> dan tekan <strong>Ulangi Tutorial</strong>. Tutorial balapan dan lapak akan muncul kembali pada run berikutnya.</p>
+
+        <h3>Bagaimana cara menghemat baterai atau meningkatkan performa di perangkat lama?</h3>
+        <p>Aktifkan <strong>Mode Hemat Baterai (grafis)</strong> di menu <strong>Pengaturan</strong>.</p>
+
+        <h3>Kenapa suara game tidak keluar saat mode senyap?</h3>
+        <p>Bubur Racing mengikuti tombol senyap perangkat (<em>ambient audio</em>) agar musik Anda dari aplikasi lain tetap bisa diputar. Pastikan mode senyap mati dan cek slider Musik / Efek suara di Pengaturan.</p>
+
+        <h3>Bagaimana cara mengatur izin pelacakan iklan (ATT)?</h3>
+        <p>Anda dapat mengubah izin pelacakan kapan saja di <strong>Pengaturan iOS &rarr; Privasi &amp; Keamanan &rarr; Pelacakan</strong>. Iklan rewarded bersifat opsional.</p>
+      </section>
+    </main>
+
+    <footer>
+      &copy; 2026 Bubur Racing &bull; <a href="./privacy-policy.html">Privacy Policy</a>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(l) {
+      document.body.classList.toggle('id', l === 'id');
+      document.documentElement.lang = l;
+      document.getElementById('btn-en').classList.toggle('active', l === 'en');
+      document.getElementById('btn-id').classList.toggle('active', l === 'id');
+    }
+  </script>
+</body>
+</html>
